@@ -51,28 +51,21 @@ An intelligent platform that helps students and job seekers prepare for their ca
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,javascript,html,css,react,nextjs,nodejs,docker,aws,mongodb,mysql,sqlite,git,github,vscode&perline=10" />
 </p>
 
-**AI / ML Stack**  
-`Python` • `PyTorch` • `TensorFlow` • `Scikit-learn` • `OpenCV` • `Pandas` • `NLP` • `Generative AI`
-
 ---
 
 ### 📊 GitHub Analytics
 
 <div align="center">
 
-  <!-- Main Stats -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vipulchandra437&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipulchandra437&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <!-- Main Stats Card (using more reliable endpoint) -->
+  <img src="https://github-readme-stats.vercel.app/api?username=vipulchandra437&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipulchandra437&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
 
   <br><br>
 
-  <!-- Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vipulchandra437&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-  <br><br>
-
-  <!-- Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=vipulchandra437&theme=tokyonight&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+  <!-- Streak Stats (working endpoint) -->
+  <img src="https://streak-stats.demolab.com/?user=vipulchandra437&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -81,30 +74,43 @@ An intelligent platform that helps students and job seekers prepare for their ca
 ### 📈 Contribution Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vipulchandra437&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vipulchandra437&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 </div>
 
 ---
 
-### ⭐ Stars & Profile Summary
+### ⭐ Stars & Summary Card (Alternative - more reliable)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vipulchandra437&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" height="165" />
+  <img src="https://gitshine.com/card/vipulchandra437" alt="GitHub Summary Card" width="100%" />
 </div>
 
 ---
 
-### 🐍 Contribution Snake (Optional - needs setup)
+### 🏆 GitHub Trophies
 
-> To enable the animated snake, you need to add a GitHub Action in your profile repository.  
-> Once set up, replace the placeholder below with the real image.
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vipulchandra437&theme=tokyonight&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+</div>
 
-```html
-<!-- Uncomment after setting up the snake action -->
-<!--
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vipulchandra437/vipulchandra437/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vipulchandra437/vipulchandra437/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/vipulchandra437/vipulchandra437/output/github-contribution-grid-snake.svg" />
-</picture>
--->
+---
+
+### 🤝 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vipul-rana-1b6660303/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:vipul.rana.0612@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/vipulchandra437">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+  <i>Learning, building, and improving one commit at a time 🚀</i>
+</div>
