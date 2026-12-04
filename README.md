@@ -53,44 +53,26 @@ An intelligent platform that helps students and job seekers prepare for their ca
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Analytics (Working)
 
 <div align="center">
 
-  <!-- Main Stats Card (using more reliable endpoint) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=vipulchandra437&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipulchandra437&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
+  <!-- Best working card right now -->
+  <img src="https://gitshine.com/card/vipulchandra437" alt="GitHub Stats" width="100%" />
 
   <br><br>
 
-  <!-- Streak Stats (working endpoint) -->
+  <!-- Working Streak Stats -->
   <img src="https://streak-stats.demolab.com/?user=vipulchandra437&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-### 📈 Contribution Activity Graph
+### 📈 Contribution Activity Graph (Updated URL)
 
 <div align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vipulchandra437&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
-</div>
-
----
-
-### ⭐ Stars & Summary Card (Alternative - more reliable)
-
-<div align="center">
-  <img src="https://gitshine.com/card/vipulchandra437" alt="GitHub Summary Card" width="100%" />
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vipulchandra437&theme=tokyonight&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </div>
 
 ---
