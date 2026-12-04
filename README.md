@@ -1,30 +1,87 @@
-<h1 align="center">Hi 👋, I'm Vipul Chandra</h1>
-<h3 align="center">A passionate aspiring AI Engineer from India, focused on building intelligent solutions with Machine Learning and Generative AI</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vipulchandra437&label=Profile%20views&color=0e75b6&style=flat" alt="vipulchandra437" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vipulchandra437" alt="vipulchandra437" /></a> </p>
+\<h1 align="center">Hi 👋, I'm Vipul Chandra\</h1>
 
-- 🔭 I’m currently working on [CareerPilot](https://careerpilot-sage-ten.vercel.app/)
+\<h3 align="center">Aspiring AI Engineer | Machine Learning | Generative AI\</h3>
 
-- 🌱 I’m currently learning **AI Engineering to build intelligent real-world applications**
+\<p align="center">
+&#x20; Building intelligent applications and exploring how AI can solve real-world problems.
+\</p>
 
-- 👯 I’m looking to collaborate on [CareerPilot](https://careerpilot-sage-ten.vercel.app/)
+\<p align="center">
+&#x20; \<a href="[https://github.com/vipulchandra437](https://github.com/vipulchandra437)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=vipulchandra437&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=vipulchandra437\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/vipulchandra437?tab=followers](https://github.com/vipulchandra437?tab=followers)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/vipulchandra437?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/vipulchandra437?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
+&#x20; \</a>
+\</p>
 
-- 🤝 I’m looking for help with [CareerPilot](https://careerpilot-sage-ten.vercel.app/)
+---
 
-- 📫 How to reach me **vipul.rana.0612@gmail.com**
+## 👨‍💻 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/vipul-rana-1b6660303/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vipul-rana-1b6660303/" height="30" width="40" /></a>
-</p>
+- 🔭 Currently building [**CareerPilot**](https://careerpilot-sage-ten.vercel.app/)
+- 🌱 Learning **AI Engineering, Machine Learning and Generative AI**
+- 💡 Interested in building intelligent, practical AI-powered applications.
+- 🤝 Open to collaborating on AI/ML and open-source projects.
+- 🎯 Working towards becoming an **AI Engineer**.
+- 📫 Reach me at [**vipul.rana.0612@gmail.com**](mailto\:vipul.rana.0612@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vipulchandra437&show_icons=true&locale=en&layout=compact" alt="vipulchandra437" /></p>
+## 🚀 Featured Project
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vipulchandra437&show_icons=true&locale=en" alt="vipulchandra437" /></p>
+### CareerPilot | AI-Powered Career Platform
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vipulchandra437&" alt="vipulchandra437" /></p>
+\<a href="[https://careerpilot-sage-ten.vercel.app/](https://careerpilot-sage-ten.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/Live%20Project-Visit%20CareerPilot-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Project-Visit%20CareerPilot-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Visit CareerPilot" />
+\</a>
+\<a href="[https://github.com/vipulchandra437/Careerpilot](https://github.com/vipulchandra437/Careerpilot)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="CareerPilot Source Code" />
+\</a>
+
+An AI-powered career companion designed to help students and job seekers prepare for their professional journey.
+
+**Key Features**
+
+- 📄 Resume Builder and Resume Analyzer
+- 🎯 AI-Powered Mock Interviews
+- 💻 Technical and Coding Practice
+- 🧭 Personalized Learning Roadmaps
+- 🤖 AI Career Mentor
+- 📊 Career Progress Tracking
+
+---
+
+## 🛠️ Languages and Technologies
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,html,css,react,nextjs,nodejs,tailwind,docker,aws,mongodb,mysql,sqlite,git,github,vscode](https://skillicons.dev/icons?i=python,java,js,html,css,react,nextjs,nodejs,tailwind,docker,aws,mongodb,mysql,sqlite,git,github,vscode)" alt="Technology Stack" />
+\</p>
+
+### AI / ML Ecosystem
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Machine%20Learning-102A43?style=flat-square](https://img.shields.io/badge/Machine%20Learning-102A43?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Generative%20AI-2563EB?style=flat-square](https://img.shields.io/badge/Generative%20AI-2563EB?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)" /> \</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img width="75%" src="[https://ghstats.dev/api/card?username=vipulchandra437&theme=tokyonight](https://ghstats.dev/api/card?username=vipulchandra437\&theme=tokyonight)" alt="GitHub Analytics" /> \</p>
+
+\<p align="center">   \<img width="75%" src="[https://gitshine.com/card/vipulchandra437](https://gitshine.com/card/vipulchandra437)" alt="GitHub Contributions, Streaks, Stars and Languages" /> \</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/vipulchandra437/vipulchandra437/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/vipulchandra437/vipulchandra437/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake Animation" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/vipul-rana-1b6660303/](https://www.linkedin.com/in/vipul-rana-1b6660303/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:vipul.rana.0612\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://github.com/vipulchandra437](https://github.com/vipulchandra437)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+
+\<p align="center">   \<i>Learning, building, and improving one commit at a time. 🚀\</i> \</p>
