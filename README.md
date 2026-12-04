@@ -1,5 +1,3 @@
-
-
 \<h1 align="center">Hi 👋, I'm Vipul Chandra\</h1>
 
 \<h3 align="center">Aspiring AI Engineer | Machine Learning | Generative AI\</h3>
