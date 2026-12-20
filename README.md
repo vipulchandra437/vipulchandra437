@@ -18,7 +18,6 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently building **[CareerPilot](https://careerpilot-sage-ten.vercel.app/)** — an AI-powered career platform
 - 🌱 Learning **AI Engineering**, Machine Learning, Generative AI & real-world deployment
 - 💡 Passionate about building practical AI applications that solve real problems
 - 🤝 Open to collaborate on AI/ML projects and open-source
